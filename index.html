@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Peru Recommendations</title>
+<style>
+  @page { size: A4; margin: 14mm 13mm; }
+
+  :root {
+    --ink: #16130f;
+    --soft: #6d675e;
+    --rule: #d8d1c4;
+    --paper: #faf6ee;
+    --accent: #b4552d;
+  }
+
+  * { box-sizing: border-box; }
+
+  html { background: #efeae1; }
+
+  body {
+    margin: 0;
+    padding: 18mm 0;
+    background: #efeae1;
+    color: var(--ink);
+    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .sheet {
+    width: 210mm;
+    min-height: 297mm;
+    margin: 0 auto;
+    padding: 16mm 15mm 14mm;
+    background: var(--paper);
+    box-shadow: 0 2px 40px rgba(0,0,0,.14);
+    position: relative;
+  }
+
+  header { text-align: center; padding-bottom: 7mm; }
+
+  h1 {
+    margin: 0;
+    font-size: 62pt;
+    font-weight: 400;
+    letter-spacing: .22em;
+    text-indent: .22em;
+    line-height: 1;
+  }
+
+  .kicker {
+    margin: 5mm 0 0;
+    font-size: 8.5pt;
+    letter-spacing: .3em;
+    text-indent: .3em;
+    text-transform: uppercase;
+    color: var(--ink);
+  }
+
+  .kicker::before {
+    content: "";
+    display: block;
+    width: 22mm;
+    height: 1px;
+    background: var(--ink);
+    margin: 0 auto 4mm;
+  }
+
+  .intro {
+    margin: 4mm auto 0;
+    max-width: 128mm;
+    font-size: 9pt;
+    line-height: 1.55;
+    color: var(--soft);
+    font-style: italic;
+  }
+
+  .city-top {
+    color: var(--ink);
+    margin: 7mm 0 5mm;
+    padding-bottom: 2mm;
+    border-top: 1px solid var(--ink);
+    padding-top: 5mm;
+    font-size: 15pt;
+    font-weight: 400;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+    text-align: center;
+  }
+
+  main {
+    columns: 2;
+    column-gap: 11mm;
+    column-rule: 1px solid var(--rule);
+    padding-top: 0;
+  }
+
+  section { break-inside: avoid; margin-bottom: 6mm; }
+
+  h2 {
+    margin: 0 0 3mm;
+    font-size: 8pt;
+    font-weight: 700;
+    letter-spacing: .22em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+
+  .note {
+    margin: -1.5mm 0 3mm;
+    font-size: 7.6pt;
+    line-height: 1.5;
+    color: var(--soft);
+    font-style: italic;
+  }
+
+  .entry {
+    break-inside: avoid;
+    padding: 0 0 2.4mm;
+    margin-bottom: 2.4mm;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  section .entry:last-child { border-bottom: none; }
+
+  .entry b {
+    display: block;
+    font-size: 10.5pt;
+    font-weight: 700;
+    letter-spacing: .04em;
+  }
+
+  .entry b a { color: inherit; text-decoration: none; }
+
+  .entry span {
+    display: block;
+    margin-top: .8mm;
+    font-size: 8pt;
+    line-height: 1.45;
+    color: var(--soft);
+  }
+
+  .city {
+    margin-top: 2mm;
+  }
+
+  .city-head {
+    color: var(--ink);
+    font-weight: 400;
+    font-size: 15pt;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+    margin: 0 0 4mm;
+    padding-bottom: 2mm;
+    border-bottom: 1px solid var(--ink);
+  }
+
+  footer {
+    margin-top: 8mm;
+    padding-top: 4mm;
+    border-top: 1px solid var(--ink);
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 8mm;
+  }
+
+  .sig { line-height: 1.3; }
+
+  .sig .name {
+    font-size: 19pt;
+    font-style: italic;
+    letter-spacing: .02em;
+    color: var(--accent);
+  }
+
+  .sig .role {
+    display: block;
+    margin-top: 1.5mm;
+    font-size: 7pt;
+    letter-spacing: .24em;
+    text-transform: uppercase;
+    color: var(--soft);
+  }
+  @media print {
+    html, body { background: #fff; }
+    body { padding: 0; }
+    .sheet { width: auto; min-height: 0; margin: 0; padding: 0; box-shadow: none; background: #fff; }
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <header>
+    <h1>PERU</h1>
+    <p class="kicker">Eating in Lima and Cusco</p>
+    <p class="intro">Places I actually like, and a few borrowed. Not a ranking. Reserve ahead where you can.</p>
+  </header>
+
+  <h2 class="city-top">Lima</h2>
+
+  <main>
+
+    <section>
+      <h2>Ceviche &amp; Seafood</h2>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Cala+Barranco+Lima">Cala</a></b><span>Barranco. Get a table facing the sea. Try the ceviche Cala.</span></div>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=La+Rosa+N%C3%A1utica+Lima">La Rosa Náutica</a></b><span>Miraflores. A date at sunset, table looking at the ocean. Camarones a la piedra.</span></div>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=La+Picanter%C3%ADa+Lima">La Picantería</a></b><span>Seafood in the style of northern Peru.</span></div>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=El+Mercado+Rafael+Osterling+Lima">El Mercado</a></b><span>Rafael Osterling.</span></div>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Cumpa+Taberna+Criolla+Lima">Cumpa Taberna</a></b><span>Criollo taberna, generous plates.</span></div>
+    </section>
+
+    <section>
+      <h2>Nikkei</h2>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Fan+Nikkei+Lima">Fan</a></b><span>Great, great nikkei. Nigiris de concha and the tiraditos.</span></div>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Tomo+Nikkei+Lima">Tomo</a></b><span>Also excellent. Nigiris de concha too.</span></div>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Motomaki+Lima">Motomaki</a></b><span>Best makis for delivery.</span></div>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Osaka+Nikkei+Lima">Osaka</a></b><span>The established name.</span></div>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Maketto+Lima">Sutorito Maketto</a></b><span>Rolls worth the detour.</span></div>
+    </section>
+
+    <section>
+      <h2>Criollo &amp; Traditional</h2>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Caf%C3%A9+del+Museo+Larco+Lima">Restaurante Museo Larco</a></b><span>Pueblo Libre. Beautiful setting. Conchas a la parrilla.</span></div>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Restaurante+Huaca+Pucllana+Lima">Huaca Pucllana</a></b><span>Miraflores. Dinner over the lit ruins. Desserts are good.</span></div>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Tanta+Larcomar+Lima">Tanta</a></b><span>Larcomar. Reliable at any hour, a chain with many locations.</span></div>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=El+Bodeg%C3%B3n+Lima">El Bodegón</a></b><span>Enzo's personal favorite.</span></div>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Isolina+Taberna+Peruana+Barranco+Lima">Isolina</a></b><span>Barranco. Same lane, his second favorite.</span></div>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Panchita+Miraflores+Lima">Panchita</a></b><span>Criollo classics done properly.</span></div>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Chicho+Restaurante+Lima">Chicho</a></b><span>Warm room, traditional cooking.</span></div>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Awicha+Restaurante+Lima">Awicha</a></b><span>Less traditional recipes, still very good.</span></div>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Siete+Sopas+Lima">Siete Sopas</a></b><span>Every Peruvian soup, open very late. Where you go after a party.</span></div>
+    </section>
+
+    <section>
+      <h2>Dinner Date</h2>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Rafael+Restaurante+Miraflores+Lima">Rafael</a></b><span>Ask for the uñas de cangrejo.</span></div>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Osso+Carniceria+y+Salumeria+Lima">Osso</a></b><span>Meat with a Peruvian twist.</span></div>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=La+Rosa+N%C3%A1utica+Lima">La Rosa Náutica</a></b><span>See seafood. Sunset table.</span></div>
+    </section>
+
+    <section>
+      <h2>Fine Dining</h2>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Central+Restaurante+Lima">Central</a></b><span>Virgilio Martínez.</span></div>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Maido+Lima">Maido</a></b><span>Some say better than Central.</span></div>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Kjolle+Lima">Kjolle</a></b><span>Same complex as Central, very similar.</span></div>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=M%C3%A9rito+Barranco+Lima">Mérito</a></b><span>Ex-Central chef. Excellent.</span></div>
+    </section>
+
+    <section>
+      <h2>Author Cuisine</h2>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Los+Primos+de+San+Juan+Lima">Los Primos de San Juan</a></b><span>Upcoming, cool vibes. Pasta de erizo and the chaufa.</span></div>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Pasta+Restaurante+Lima">Pasta</a></b><span>Small room, precise cooking.</span></div>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Troppo+Barranco+Lima">Troppo</a></b><span>Barranco.</span></div>
+    </section>
+
+    <section>
+      <h2>Chifa</h2>
+      <p class="note">Peruvian-Chinese. You will not find it like this anywhere else.</p>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Walok+Chifa+Lima">Walok</a></b><span>Best wantán frito.</span></div>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Chifa+Master+Kong+Lima">Master Kong</a></b><span>Best chifa in Peru.</span></div>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Chifa+Titi+Lima">Chifa Titi</a></b><span>Second best.</span></div>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Kion+Peruvian+Chinese+La+Mar+Lima">Kion</a></b><span>My bestie's pick. La Mar and Núñez de Balboa.</span></div>
+    </section>
+
+    <section>
+      <h2>Delivery</h2>
+      <p class="note">Usually orderable on Rappi.</p>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Tori+Pollo+a+la+Brasa+Lima">Tori</a></b><span>My favorite pollo a la brasa. Great salsas.</span></div>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=La+Antojer%C3%ADa+Lima">La Antojería</a></b><span>Criollo antojos, travels well.</span></div>
+    </section>
+
+    <section>
+      <h2>Breakfast &amp; Sandwiches</h2>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=El+Chinito+Lima">El Chinito</a></b><span>The sandwich de chicharrón.</span></div>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=La+Lucha+Sangucher%C3%ADa+Lima">La Lucha</a></b><span>Sanguchería, always open, always busy. Try las papas fritas.</span></div>
+    </section>
+
+    <section>
+      <h2>Coffee</h2>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Demo+Cafe+Lima">Demo</a></b><span>Pastries worth the queue.</span></div>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Neira+Caf%C3%A9+Lab+Lima">Neira</a></b><span>Serious coffee.</span></div>
+    </section>
+
+    <section>
+      <h2>Bars</h2>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Sastrer%C3%ADa+Mart%C3%ADnez+Lima">Sastrería Martínez</a></b><span>Cocktails, no fuss.</span></div>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=La+Noche+de+Barranco+Lima">La Noche de Barranco</a></b><span>Live music, late.</span></div>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Cervecer%C3%ADa+del+Valle+Lima">Cervecería del Valle</a></b><span>Beer, easy room.</span></div>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Carnaval+Bar+Lima">Carnaval</a></b><span>On every world list, deservedly.</span></div>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Ladybee+Bar+Lima">Ladybee</a></b><span>Small, inventive.</span></div>
+    </section>
+
+  </main>
+
+  <h2 class="city-top">Cusco</h2>
+
+  <main>
+
+    <section>
+      <h2>Criollo &amp; Picanterías</h2>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Nuna+Raymi+Cusco">Nuna Raymi</a></b><span>Ají de gallina, degustación de papas nativas, picarones.</span></div>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=La+Chomba+Picanter%C3%ADa+Cusco">La Chomba</a></b><span>My sister's pick. Traditional picantería, not pretty.</span></div>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=La+Cusque%C3%B1%C3%ADsima+Cusco">La Cusqueñísima</a></b><span>My sister's pick. The fancier picantería.</span></div>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Kusykay+Peruvian+Craft+Food+Cusco">Kusykay</a></b><span>Peruvian craft food.</span></div>
+    </section>
+
+    <section>
+      <h2>Author Cuisine</h2>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Cicciolina+Cusco">Cicciolina</a></b><span>My sister's pick. Novo andino tapas in a colonial casona.</span></div>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=R%C3%BAcula+Cusco">Rúcula</a></b><span>My sister's pick. Off the Plaza, own vegetable garden.</span></div>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Oculto+Cusco">Oculto</a></b><span>My sister's pick. Small shared plates, dim and intimate.</span></div>
+    </section>
+
+    <section>
+      <h2>Plant-Based</h2>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Green+Point+Vegan+Restaurant+Cusco">Greenpoint</a></b><span>My sister's pick. Fully plant-based and still delicious.</span></div>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Qura+Restaurant+Cusco">Qura</a></b><span>My sister's pick. Plant-based options.</span></div>
+    </section>
+
+    <section>
+      <h2>Chifa</h2>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Kion+Peruvian+Chinese+Cusco">Kion</a></b><span>My bestie's pick. Dim sum and Peking duck, Calle Triunfo.</span></div>
+    </section>
+
+    <section>
+      <h2>Coffee</h2>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Florencia+y+Fortunata+Specialty+Coffee+Cusco">Florencia y Fortunata</a></b><span>Specialty coffee and pastries.</span></div>
+    </section>
+
+    <section>
+      <h2>Pizza</h2>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Chez+Maggy+Cusco">Antigua Pizzería Chez Maggy</a></b><span>The classic Cusco pizza.</span></div>
+    </section>
+
+    <section>
+      <h2>Drinks &amp; Setting</h2>
+      <div class="entry"><b><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Belmond+Hotel+Monasterio+Cusco">Hotel Monasterio</a></b><span>Go for food or drinks. The building alone is worth it.</span></div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="sig">
+      <span class="name">Adolfo Valdivieso</span>
+      <span class="role">Recommendations, Lima &amp; Cusco</span>
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>
